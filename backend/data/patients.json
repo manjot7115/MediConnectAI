@@ -1,0 +1,26 @@
+[
+    {
+        "patientId": "demo_patient",
+        "dob": "1995-08-15",
+        "gender": "Female",
+        "bloodGroup": "O-Positive",
+        "address": "742 Evergreen Terrace, Springfield",
+        "emergencyContact": {
+            "name": "Homer Doe",
+            "phone": "+1-555-0100",
+            "relation": "Spouse"
+        }
+    },
+    {
+        "patientId": "fe985063-042d-43a5-a48b-4b2778918bec",
+        "dob": "",
+        "gender": "",
+        "bloodGroup": "",
+        "address": "",
+        "emergencyContact": {
+            "name": "",
+            "phone": "",
+            "relation": ""
+        }
+    }
+]

@@ -1,0 +1,35 @@
+[
+    {
+        "reviewId": "rev_1",
+        "appointmentId": "app_prev_1",
+        "patientId": "demo_patient",
+        "patientName": "Jane Doe",
+        "targetId": "demo_doctor",
+        "targetType": "doctor",
+        "rating": 5,
+        "comment": "Dr. Sarah was extremely patient and professional. She explained my knee surgery options clearly.",
+        "createdAt": "2026-02-05T14:30:00Z"
+    },
+    {
+        "reviewId": "rev_2",
+        "appointmentId": "app_prev_1",
+        "patientId": "demo_patient",
+        "patientName": "Jane Doe",
+        "targetId": "hosp_1",
+        "targetType": "hospital",
+        "rating": 5,
+        "comment": "City General Hospital is super clean and the staff was extremely helpful during my check-in.",
+        "createdAt": "2026-02-05T14:35:00Z"
+    },
+    {
+        "reviewId": "rev_3",
+        "appointmentId": "app_prev_2",
+        "patientId": "demo_patient",
+        "patientName": "Jane Doe",
+        "targetId": "doc_5",
+        "targetType": "doctor",
+        "rating": 4,
+        "comment": "Great consultant, resolved my skin rash. Highly recommend.",
+        "createdAt": "2026-02-10T10:00:00Z"
+    }
+]

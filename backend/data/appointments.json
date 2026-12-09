@@ -1,0 +1,15 @@
+[
+    {
+        "appointmentId": "app_10d4a02e",
+        "patientId": "test_patient",
+        "doctorId": "demo_doctor",
+        "hospitalId": "hosp_1",
+        "date": "2026-08-25",
+        "timeSlot": "10:00 AM",
+        "status": "pending",
+        "reason": "Routine orthopedic consult",
+        "notes": "",
+        "prescriptionUrl": "",
+        "createdAt": "2026-08-21T13:42:26.243028Z"
+    }
+]

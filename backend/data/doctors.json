@@ -1,0 +1,600 @@
+[
+    {
+        "doctorId": "demo_doctor",
+        "hospitalId": "hosp_1",
+        "name": "Dr. Sarah Jenkins",
+        "specialization": "Orthopedics",
+        "qualification": "MD, Board Certified Orthopedic Surgeon",
+        "experience": 14,
+        "rating": 4.9,
+        "consultationFee": 250,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_2",
+        "hospitalId": "hosp_1",
+        "name": "Dr. Alan Mercer",
+        "specialization": "General Medicine",
+        "qualification": "MD - Internal Medicine",
+        "experience": 10,
+        "rating": 4.5,
+        "consultationFee": 120,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_3",
+        "hospitalId": "hosp_1",
+        "name": "Dr. Emily Sanders",
+        "specialization": "Cardiology",
+        "qualification": "MD, FACC - Cardiologist",
+        "experience": 18,
+        "rating": 4.8,
+        "consultationFee": 300,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_4",
+        "hospitalId": "hosp_1",
+        "name": "Dr. David Cho",
+        "specialization": "Pediatrics",
+        "qualification": "MD - Pediatrician",
+        "experience": 8,
+        "rating": 4.8,
+        "consultationFee": 100,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_5",
+        "hospitalId": "hosp_2",
+        "name": "Dr. Olivia Vance",
+        "specialization": "Dermatology",
+        "qualification": "MD - Dermatologist",
+        "experience": 9,
+        "rating": 4.9,
+        "consultationFee": 150,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_6",
+        "hospitalId": "hosp_2",
+        "name": "Dr. Robert Lang",
+        "specialization": "ENT",
+        "qualification": "MD - Otolaryngologist",
+        "experience": 15,
+        "rating": 4.5,
+        "consultationFee": 180,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_7",
+        "hospitalId": "hosp_2",
+        "name": "Dr. Rachel Green",
+        "specialization": "Ophthalmology",
+        "qualification": "MD - Ophthalmologist",
+        "experience": 7,
+        "rating": 4.7,
+        "consultationFee": 130,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_8",
+        "hospitalId": "hosp_3",
+        "name": "Dr. Marcus Vance",
+        "specialization": "Cardiology",
+        "qualification": "MD, FACC - Interventional Cardiologist",
+        "experience": 22,
+        "rating": 4.7,
+        "consultationFee": 350,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_9",
+        "hospitalId": "hosp_3",
+        "name": "Dr. Henry Wu",
+        "specialization": "General Medicine",
+        "qualification": "MD - General Physician",
+        "experience": 6,
+        "rating": 4.6,
+        "consultationFee": 90,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_10",
+        "hospitalId": "hosp_4",
+        "name": "Dr. Fiona Gallagher",
+        "specialization": "Orthopedics",
+        "qualification": "MD - Orthopedic Trauma Specialist",
+        "experience": 12,
+        "rating": 4.7,
+        "consultationFee": 220,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_11",
+        "hospitalId": "hosp_4",
+        "name": "Dr. Bruce Banner",
+        "specialization": "Neurology",
+        "qualification": "MD, PhD - Neurosurgeon",
+        "experience": 25,
+        "rating": 4.5,
+        "consultationFee": 450,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_12",
+        "hospitalId": "hosp_5",
+        "name": "Dr. Angela Martin",
+        "specialization": "Pediatrics",
+        "qualification": "MD - Pediatric Care",
+        "experience": 11,
+        "rating": 4.6,
+        "consultationFee": 140,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_13",
+        "hospitalId": "hosp_5",
+        "name": "Dr. Pam Beesly",
+        "specialization": "Gynecology",
+        "qualification": "MD - Obstetrician and Gynecologist",
+        "experience": 13,
+        "rating": 4.8,
+        "consultationFee": 200,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_14",
+        "hospitalId": "hosp_6",
+        "name": "Dr. Dwight Schrute",
+        "specialization": "ENT",
+        "qualification": "MD - Ear, Nose, Throat Specialist",
+        "experience": 16,
+        "rating": 4.6,
+        "consultationFee": 170,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_15",
+        "hospitalId": "hosp_6",
+        "name": "Dr. Jim Halpert",
+        "specialization": "Ophthalmology",
+        "qualification": "MD - Cornea Specialist",
+        "experience": 9,
+        "rating": 4.9,
+        "consultationFee": 140,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_16",
+        "hospitalId": "hosp_7",
+        "name": "Dr. Michael Scott",
+        "specialization": "Dermatology",
+        "qualification": "MD - Cosmetic Dermatologist",
+        "experience": 20,
+        "rating": 4.5,
+        "consultationFee": 240,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_17",
+        "hospitalId": "hosp_7",
+        "name": "Dr. Toby Flenderson",
+        "specialization": "General Medicine",
+        "qualification": "MD - General Family Physician",
+        "experience": 5,
+        "rating": 4.5,
+        "consultationFee": 80,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_18",
+        "hospitalId": "hosp_8",
+        "name": "Dr. Charles Xavier",
+        "specialization": "Neurology",
+        "qualification": "MD, PhD - Clinical Neurologist",
+        "experience": 30,
+        "rating": 4.5,
+        "consultationFee": 500,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_19",
+        "hospitalId": "hosp_8",
+        "name": "Dr. Jean Grey",
+        "specialization": "General Medicine",
+        "qualification": "MD - Family Medicine Specialist",
+        "experience": 10,
+        "rating": 4.5,
+        "consultationFee": 150,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_20",
+        "hospitalId": "hosp_9",
+        "name": "Dr. Perry Cox",
+        "specialization": "General Medicine",
+        "qualification": "MD - Senior Attending Physician",
+        "experience": 19,
+        "rating": 4.9,
+        "consultationFee": 160,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_21",
+        "hospitalId": "hosp_9",
+        "name": "Dr. Elliot Reid",
+        "specialization": "Pediatrics",
+        "qualification": "MD - Pediatric Medicine",
+        "experience": 8,
+        "rating": 4.8,
+        "consultationFee": 110,
+        "availability": {
+            "days": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_22",
+        "hospitalId": "hosp_10",
+        "name": "Dr. John Dorian",
+        "specialization": "General Medicine",
+        "qualification": "MD - General Physician",
+        "experience": 7,
+        "rating": 4.7,
+        "consultationFee": 100,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    },
+    {
+        "doctorId": "doc_23",
+        "hospitalId": "hosp_10",
+        "name": "Dr. Christopher Turk",
+        "specialization": "Orthopedics",
+        "qualification": "MD - General Orthopedics",
+        "experience": 11,
+        "rating": 4.6,
+        "consultationFee": 200,
+        "availability": {
+            "days": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "slots": [
+                "09:00 AM",
+                "10:00 AM",
+                "11:00 AM",
+                "02:00 PM",
+                "03:00 PM",
+                "04:00 PM"
+            ]
+        },
+        "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300"
+    }
+]

@@ -1,0 +1,222 @@
+[
+    {
+        "hospitalId": "hosp_1",
+        "name": "City General Hospital",
+        "address": "456 Park Avenue, New York, NY 10022",
+        "latitude": 40.758,
+        "longitude": -73.9855,
+        "rating": 4.8,
+        "phone": "+1-212-555-0150",
+        "emergencyAvailable": true,
+        "visitingHours": "09:00 AM - 08:00 PM",
+        "departments": [
+            "General Medicine",
+            "Cardiology",
+            "Orthopedics",
+            "Pediatrics"
+        ],
+        "facilities": [
+            "ICU",
+            "24/7 Emergency",
+            "Pharmacy",
+            "Ambulance",
+            "Lab"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_2",
+        "name": "St. Jude Wellness Center",
+        "address": "890 Madison Avenue, New York, NY 10021",
+        "latitude": 40.7712,
+        "longitude": -73.9634,
+        "rating": 4.6,
+        "phone": "+1-212-555-0160",
+        "emergencyAvailable": false,
+        "visitingHours": "10:00 AM - 06:00 PM",
+        "departments": [
+            "General Medicine",
+            "Dermatology",
+            "ENT",
+            "Ophthalmology"
+        ],
+        "facilities": [
+            "Pharmacy",
+            "Lab",
+            "Outpatient Care"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_3",
+        "name": "Metro Heart & Vascular Institute",
+        "address": "120 Broadway, New York, NY 10271",
+        "latitude": 40.7081,
+        "longitude": -74.011,
+        "rating": 4.9,
+        "phone": "+1-212-555-0170",
+        "emergencyAvailable": true,
+        "visitingHours": "08:00 AM - 09:00 PM",
+        "departments": [
+            "Cardiology",
+            "General Medicine"
+        ],
+        "facilities": [
+            "Cardiac ICU",
+            "Ambulance",
+            "Advanced Cath Lab",
+            "24/7 Emergency"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1586773860418-d3b3da96a362?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_4",
+        "name": "Apex Trauma Care & Specialty",
+        "address": "550 1st Avenue, New York, NY 10016",
+        "latitude": 40.741,
+        "longitude": -73.974,
+        "rating": 4.5,
+        "phone": "+1-212-555-0180",
+        "emergencyAvailable": true,
+        "visitingHours": "24 Hours (Restricted for ICU)",
+        "departments": [
+            "Orthopedics",
+            "Neurology",
+            "General Medicine"
+        ],
+        "facilities": [
+            "Trauma Unit",
+            "ICU",
+            "Helipad",
+            "Ambulance",
+            "Pharmacy",
+            "24/7 Emergency"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_5",
+        "name": "Grace Pediatrics & Gynecology Clinic",
+        "address": "250 East 68th St, New York, NY 10065",
+        "latitude": 40.7665,
+        "longitude": -73.9599,
+        "rating": 4.7,
+        "phone": "+1-212-555-0190",
+        "emergencyAvailable": false,
+        "visitingHours": "09:00 AM - 05:00 PM",
+        "departments": [
+            "Pediatrics",
+            "Gynecology"
+        ],
+        "facilities": [
+            "Kids Play Zone",
+            "Pharmacy",
+            "Vaccination Center"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_6",
+        "name": "Beacon Eye & ENT Hospital",
+        "address": "218 Second Ave, New York, NY 10003",
+        "latitude": 40.7323,
+        "longitude": -73.9845,
+        "rating": 4.4,
+        "phone": "+1-212-555-0210",
+        "emergencyAvailable": false,
+        "visitingHours": "09:00 AM - 07:00 PM",
+        "departments": [
+            "ENT",
+            "Ophthalmology"
+        ],
+        "facilities": [
+            "Laser Eye Unit",
+            "Audiology Lab",
+            "Pharmacy"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_7",
+        "name": "Manhattan Skin & Allergy Center",
+        "address": "150 East 32nd St, New York, NY 10016",
+        "latitude": 40.7454,
+        "longitude": -73.979,
+        "rating": 4.3,
+        "phone": "+1-212-555-0220",
+        "emergencyAvailable": false,
+        "visitingHours": "10:00 AM - 06:00 PM",
+        "departments": [
+            "Dermatology",
+            "General Medicine"
+        ],
+        "facilities": [
+            "Allergy Testing Lab",
+            "Pharmacy"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_8",
+        "name": "Mount Sinai Neurological Institute",
+        "address": "1468 Madison Ave, New York, NY 10029",
+        "latitude": 40.7895,
+        "longitude": -73.953,
+        "rating": 4.9,
+        "phone": "+1-212-555-0230",
+        "emergencyAvailable": true,
+        "visitingHours": "09:00 AM - 08:00 PM",
+        "departments": [
+            "Neurology",
+            "General Medicine"
+        ],
+        "facilities": [
+            "Neuro ICU",
+            "MRI Scan Center",
+            "Ambulance",
+            "24/7 Emergency"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1586773860418-d3b3da96a362?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_9",
+        "name": "Chelsea Family Health Clinic",
+        "address": "320 West 18th St, New York, NY 10011",
+        "latitude": 40.7428,
+        "longitude": -74.0012,
+        "rating": 4.5,
+        "phone": "+1-212-555-0240",
+        "emergencyAvailable": false,
+        "visitingHours": "08:00 AM - 06:00 PM",
+        "departments": [
+            "General Medicine",
+            "Pediatrics"
+        ],
+        "facilities": [
+            "Vaccination Clinic",
+            "Pharmacy"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+        "hospitalId": "hosp_10",
+        "name": "Wall Street Urgent Care",
+        "address": "110 William St, New York, NY 10038",
+        "latitude": 40.7095,
+        "longitude": -74.0062,
+        "rating": 4.6,
+        "phone": "+1-212-555-0250",
+        "emergencyAvailable": true,
+        "visitingHours": "07:00 AM - 11:00 PM",
+        "departments": [
+            "General Medicine",
+            "Orthopedics"
+        ],
+        "facilities": [
+            "X-Ray Lab",
+            "Pharmacy",
+            "Minor Suturing Unit"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&q=80&w=600"
+    }
+]
